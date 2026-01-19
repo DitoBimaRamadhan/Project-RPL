@@ -1,0 +1,38 @@
+# ============================================================================
+# Koleksi Game Python - Requirements
+# ============================================================================
+# Python Version: 3.7+
+# Last Updated: January 2026
+# ============================================================================
+
+# ============================================================================
+# CORE DEPENDENCIES - Wajib untuk QR Code Generator
+# ============================================================================
+qrcode[pil]==7.4.2          # Library untuk generate QR codes
+Pillow==10.1.0              # Image processing library (required untuk QR)
+
+# ============================================================================
+# TESTING DEPENDENCIES - Untuk menjalankan unit tests
+# ============================================================================
+pytest==7.4.3               # Python testing framework
+pytest-cov==4.1.0           # Coverage plugin untuk pytest
+
+# ============================================================================
+# INSTALASI
+# ============================================================================
+# pip install -r requirements.txt
+#
+# ATAU install secara manual:
+# pip install qrcode[pil]==7.4.2
+# pip install Pillow==10.1.0
+# pip install pytest==7.4.3
+# pip install pytest-cov==4.1.0
+#
+# ============================================================================
+# NOTES
+# ============================================================================
+# - Game Dice, Number Guessing, dan Rock Paper Scissors hanya perlu 
+#   Python standard library (random, os, sys)
+# - qrcode dan Pillow hanya diperlukan untuk QR Code Generator
+# - pytest dan pytest-cov opsional, hanya untuk menjalankan tests
+# ============================================================================
